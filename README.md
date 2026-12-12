@@ -8,6 +8,26 @@
 
 軟體沿用 **Peer-Team Windows** 的名稱，協作用的命令為 `peer-team`。
 
+## 快速開始
+
+[下載最新正式版](https://github.com/mathersky/PeerTeamCCA/releases/latest) · [逐版變更紀錄](CHANGELOG.md) · [全部版本](https://github.com/mathersky/PeerTeamCCA/releases)
+
+1. 在最新版發行頁下載檔名以 `Windows-x64.zip` 結尾的附件及 SHA-256 清單。GitHub 自動產生的 Source code 壓縮檔只有發行庫文件。
+2. 核對下載檔後完整解壓，雙擊「安裝軟體.cmd」。首次使用可在本機檢視並信任四個 Peer-Team Hook。安裝程式會檢查 Git、Codex、Claude 與 Antigravity，依所需模式顯示還缺哪些工具和登入。
+3. 重開 Codex 與「開啟協作終端.cmd」，執行 `peer-team console setup`。新對話保留原生 Codex，明確指定 SOLO、GPTDESIGN、DESIGN、TEAM 或 AUTO 才啟用。
+4. 若已有受支援的舊版，先讓派工完成，再使用新版安裝入口。保留備份到驗收完成。要回到前一版本，可用「移除軟體.cmd」。
+
+## 2.6.0 起的更新指令
+
+| 在協作終端執行 | 作用 |
+| --- | --- |
+| `peer-team console update check` | 查詢最新穩定版及目前版本。 |
+| `peer-team console update verify` | 下載並核對 GitHub 資產、SHA-256 清單與解壓後的每一個檔案，不變更安裝。 |
+| `peer-team console update install` | 有較新正式版時執行相同核對，再備份及更新。 |
+| `peer-team console models sync` | 重新讀取模型目錄。手動固定的席位與既有主題保留。 |
+
+主程式和 Codex 外掛分開維護。以 2.6.0 為例，整合外掛維持 2.5.1。外掛內容、路徑與信任記錄不變時，更新核心可以沿用原來的 Hook。換電腦、外掛內容或信任狀態改變時，仍須在本機核對。帳號授權、模型額度、進階 Android 工具與專案核准依電腦而異。完整需求與實測範圍見各版發行說明及安裝包。
+
 ## 下載與驗證
 
 到 [GitHub Releases](https://github.com/mathersky/PeerTeamCCA/releases) 選擇所需版本。安裝方式與第三方元件授權以該版本 ZIP 隨附的文件為準。
