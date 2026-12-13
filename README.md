@@ -14,8 +14,25 @@
 
 1. 在最新版發行頁下載檔名以 `Windows-x64.zip` 結尾的附件及 SHA-256 清單。GitHub 自動產生的 Source code 壓縮檔只有發行庫文件。
 2. 核對下載檔後完整解壓，雙擊「安裝軟體.cmd」。首次使用可在本機檢視並信任四個 Peer-Team Hook。安裝程式會檢查 Git、Codex、Claude 與 Antigravity，依所需模式顯示還缺哪些工具和登入。
-3. 重開 Codex 與「開啟協作終端.cmd」，執行 `peer-team console setup`。新對話保留原生 Codex，明確指定 SOLO、GPTDESIGN、DESIGN、TEAM 或 AUTO 才啟用。
+3. 初次安裝後開啟 Codex 與「開啟協作終端.cmd」，執行 `peer-team console setup`。新對話保留原生 Codex，明確指定 SOLO、GPTDESIGN、DESIGN、TEAM 或 AUTO 才啟用。
 4. 若已有受支援的舊版，先讓派工完成，再使用新版安裝入口。保留備份到驗收完成。要回到前一版本，可用「移除軟體.cmd」。
+
+## 在同一對話切換模式
+
+[2.7.0 下載與驗收](https://github.com/mathersky/PeerTeamCCA/releases/tag/v2.7.0)
+
+在訊息開頭輸入下列任一指令即可切換，不用重開 Codex 或重新載入專案。同一對話會沿用原主題、工作進度、模型與推理強度。
+
+| 指令 | 協作方式 |
+| --- | --- |
+| 回到原生 Codex | 新對話預設狀態。停用協作並撤銷舊權杖，原對話可再次啟用。 |
+| SOLO | Codex 獨立執行、驗收與交付。 |
+| GPTDESIGN | GPT 席位參與設計，主 Codex 實作與驗收。 |
+| DESIGN | 多方設計與審查，Codex 實作與驗收。 |
+| TEAM | 共同設計、分工實作、獨立審查與驗收。 |
+| AUTO | 依任務選擇策略，明確指定其他模式即可覆蓋。 |
+
+例如先輸入「DESIGN」，接著輸入「切換至 TEAM」，需要獨立收尾時輸入「SOLO」。已在執行的工作會先收束，再於下一個 Hook 或狀態查詢套用最新指令。執行 `peer-team console session status` 查看目前策略與等待原因，請勿分享會話權杖。GPTDESIGN 和外部協作分別保存審查及核准，原有知識紀錄仍按專案授權運作。
 
 ## 2.6.0 起的更新指令
 
@@ -26,7 +43,7 @@
 | `peer-team console update install` | 有較新正式版時執行相同核對，再備份及更新。 |
 | `peer-team console models sync` | 重新讀取模型目錄。手動固定的席位與既有主題保留。 |
 
-主程式和 Codex 外掛分開維護。以 2.6.0 為例，整合外掛維持 2.5.1。外掛內容、路徑與信任記錄不變時，更新核心可以沿用原來的 Hook。換電腦、外掛內容或信任狀態改變時，仍須在本機核對。帳號授權、模型額度、進階 Android 工具與專案核准依電腦而異。完整需求與實測範圍見各版發行說明及安裝包。
+主程式和 Codex 外掛分開維護。2.6.0 和 2.7.0 都沿用 2.5.1 整合外掛。外掛內容、路徑與信任記錄不變時，更新核心可以沿用原來的 Hook。換電腦、外掛內容或信任狀態改變時，仍須在本機核對。帳號授權、模型額度、進階 Android 工具與專案核准依電腦而異。完整需求與實測範圍見各版發行說明及安裝包。
 
 ## 下載與驗證
 
