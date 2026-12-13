@@ -4,6 +4,7 @@
 
 | 版本與下載 | 變更重點 |
 | --- | --- |
+| [2.7.0](https://github.com/mathersky/PeerTeamCCA/releases/tag/v2.7.0) | 2026-12-13。從 2.6.0 升級。修正切換後會話與主題不同步、原設計無法接回。原生與五種模式可在同一對話雙向切換。保留進度、設定與各組審查紀錄，等待中的指令可被取代。185 項回歸及 30 個方向通過。沿用 2.5.1 外掛。外部服務仍須驗證。可用內建更新升級，必要時用移除工具回復。 |
 | [2.6.0](https://github.com/mathersky/PeerTeamCCA/releases/tag/v2.6.0) | 2026-12-13。從 2.5.1 升級。固定未變的整合版本，保留 Hook 信任。首次安裝可在本機核對四項 Hook，自動準備 Android 工具與服務，新增 GitHub 更新、客戶端診斷與同系列模型跟隨。原生預設、既有主題及固定值保留。172 項回歸通過，移除可回到前版。外部帳號仍須登入。 |
 | [2.5.1](https://github.com/mathersky/PeerTeamCCA/releases/tag/v2.5.1) | 修正 2.3.3 至 2.3.9 升級時由外部自訂規則引起的誤報。加入從 2.5.0 更新的支援，補上 GitHub 下載與驗證說明。 |
 | [2.5.0](https://github.com/mathersky/PeerTeamCCA/releases/tag/v2.5.0) | 新對話預設使用原生 Codex。協作按需啟用，工程知識可獨立保存，支援模型探索、主控台及 Android 任務延後。舊版升級相容性修正見 2.5.1。 |
